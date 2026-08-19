@@ -43,3 +43,23 @@ body {
 
     border-radius: 5px;
 }
+
+.login button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background-color: #333;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.login button:hover {
+    background-color: #555;
+}
